@@ -1,6 +1,9 @@
 // src/main.cpp
 // fullLife - Minimal Win32 + DirectX 11 + 60Hz FixedUpdate Bootstrap (C++20)
 
+#include "core/Logger.h"
+
+
 #define WIN32_LEAN_AND_MEAN
 #include <windows.h>
 #include <d3d11.h>
@@ -162,6 +165,9 @@ namespace {
 }
 
 int main() {
+    core::Logger::Init("fullLife.log");
+    LOG_INFO("fullLife engine starting up...");
+
     HINSTANCE hInstance = GetModuleHandleW(nullptr);
     const wchar_t* className = L"fullLifeWindowClass";
 
