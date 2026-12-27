@@ -1,7 +1,9 @@
 <Solution>
   <Configurations>
     <Platform Name="x64" />
-    <Platform Name="x86" />
   </Configurations>
-  <Project Path="fullLife.vcxproj" />
+  <Folder Name="/Solution Items/">
+    <File Path="ARCHITECTURE.md" />
+  </Folder>
+  <Project Path="fullLife.vcxproj" Id="df7e9e6d-d63b-449a-be69-ab7c3927eda8" />
 </Solution>
