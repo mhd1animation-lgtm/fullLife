@@ -167,6 +167,7 @@ namespace {
 int main() {
     core::Logger::Init("fullLife.log");
     LOG_INFO("fullLife engine starting up...");
+    LOG_INFO("Window created: {}x{}", g_width, g_height);
 
     HINSTANCE hInstance = GetModuleHandleW(nullptr);
     const wchar_t* className = L"fullLifeWindowClass";
