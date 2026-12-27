@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+	<PropertyGroup Label="UserMacros" />
+	<PropertyGroup>
+		<JoltDir>$(MSBuildThisFileDirectory)third_party\JoltPhysics</JoltDir>
+	</PropertyGroup>
+
+	<!-- Common settings for Debug & Release -->
+	<ItemDefinitionGroup>
+		<ClCompile>
+			<AdditionalIncludeDirectories>$(JoltDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+			<LanguageStandard>stdcpp20</LanguageStandard>
+			<PreprocessorDefinitions>JPH_OBJECT_STREAM;JPH_USE_AVX2;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+			<EnableEnhancedInstructionSet>AdvancedVectorExtensions2</EnableEnhancedInstructionSet>
+			<FloatingPointModel>Precise</FloatingPointModel>
+			<DisableSpecificWarnings>4865;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+			<TreatWarningAsError>false</TreatWarningAsError>
+		</ClCompile>
+	</ItemDefinitionGroup>
+
+	<!-- Debug x64: /MDd + Debug Renderer + Profiler -->
+	<ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+		<ClCompile>
+			<RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+			<PreprocessorDefinitions>JPH_DEBUG_RENDERER;JPH_PROFILE_ENABLED;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+		</ClCompile>
+	</ItemDefinitionGroup>
+
+	<!-- Release x64: /MD -->
+	<ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+		<ClCompile>
+			<RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+			<PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+		</ClCompile>
+	</ItemDefinitionGroup>
+</Project>

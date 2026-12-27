@@ -6,4 +6,5 @@
     <File Path="ARCHITECTURE.md" />
   </Folder>
   <Project Path="fullLife.vcxproj" Id="df7e9e6d-d63b-449a-be69-ab7c3927eda8" />
+  <Project Path="third_party/JoltPhysics/Build/build_vs/Jolt.vcxproj" Id="2f17e7f8-5363-39e3-9259-2a746a706e9c" />
 </Solution>

@@ -1,0 +1,4 @@
+D:/Dev/fullLife/fullLife/third_party/JoltPhysics/Build/build_vs/CMakeFiles/Jolt.dir
+D:/Dev/fullLife/fullLife/third_party/JoltPhysics/Build/build_vs/CMakeFiles/INSTALL.dir
+D:/Dev/fullLife/fullLife/third_party/JoltPhysics/Build/build_vs/CMakeFiles/ALL_BUILD.dir
+D:/Dev/fullLife/fullLife/third_party/JoltPhysics/Build/build_vs/CMakeFiles/ZERO_CHECK.dir
